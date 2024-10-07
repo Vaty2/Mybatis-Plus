@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ppap.mapper.ShtbitempermissionMapper">
+
+    <resultMap id="BaseResultMap" type="com.ppap.domain.Shtbitempermission">
+            <result property="id" column="ID" jdbcType="NUMERIC"/>
+            <result property="code" column="Code" jdbcType="VARCHAR"/>
+            <result property="functioncode" column="FunctionCode" jdbcType="VARCHAR"/>
+            <result property="functionname" column="FunctionName" jdbcType="VARCHAR"/>
+            <result property="functiontype" column="FunctionType" jdbcType="VARCHAR"/>
+            <result property="isinactive" column="IsInactive" jdbcType="BIT"/>
+            <result property="lastby" column="LastBy" jdbcType="VARCHAR"/>
+            <result property="lastdate" column="LastDate" jdbcType="TIMESTAMP"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        ID,Code,FunctionCode,
+        FunctionName,FunctionType,IsInactive,
+        LastBy,LastDate
+    </sql>
+</mapper>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ppap.mapper.ShtbusersystemMapper">
+
+    <resultMap id="BaseResultMap" type="com.ppap.domain.Shtbusersystem">
+            <result property="id" column="ID" jdbcType="NUMERIC"/>
+            <result property="usercode" column="UserCode" jdbcType="VARCHAR"/>
+            <result property="firstname" column="FirstName" jdbcType="VARCHAR"/>
+            <result property="lastname" column="LastName" jdbcType="VARCHAR"/>
+            <result property="username" column="UserName" jdbcType="VARCHAR"/>
+            <result property="password" column="Password" jdbcType="VARCHAR"/>
+            <result property="cardid" column="CardID" jdbcType="VARCHAR"/>
+            <result property="phone" column="Phone" jdbcType="VARCHAR"/>
+            <result property="email" column="Email" jdbcType="VARCHAR"/>
+            <result property="isinactive" column="IsInactive" jdbcType="BIT"/>
+            <result property="lastby" column="LastBy" jdbcType="VARCHAR"/>
+            <result property="lastdate" column="LastDate" jdbcType="TIMESTAMP"/>
+            <result property="isinused" column="IsInUsed" jdbcType="BIT"/>
+            <result property="lastlogin" column="LastLogin" jdbcType="TIMESTAMP"/>
+            <result property="numoffail" column="NumOfFail" jdbcType="INTEGER"/>
+            <result property="recordislock" column="RecordIsLock" jdbcType="INTEGER"/>
+            <result property="isdeleted" column="IsDeleted" jdbcType="BIT"/>
+            <result property="picture" column="Picture" jdbcType="VARCHAR"/>
+            <result property="staffcode" column="StaffCode" jdbcType="VARCHAR"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        ID,UserCode,FirstName,
+        LastName,UserName,Password,
+        CardID,Phone,Email,
+        IsInactive,LastBy,LastDate,
+        IsInUsed,LastLogin,NumOfFail,
+        RecordIsLock,IsDeleted,Picture,
+        StaffCode
+    </sql>
+    <select id="getUserDetails" resultType="com.ppap.domain.dto.LoginUserDto">  </select>
+</mapper>

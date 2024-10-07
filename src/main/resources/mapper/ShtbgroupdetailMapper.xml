@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ppap.mapper.ShtbgroupdetailMapper">
+
+    <resultMap id="BaseResultMap" type="com.ppap.domain.Shtbgroupdetail">
+            <result property="id" column="ID" jdbcType="NUMERIC"/>
+            <result property="groupcode" column="GroupCode" jdbcType="VARCHAR"/>
+            <result property="functioncode" column="FunctionCode" jdbcType="VARCHAR"/>
+            <result property="description" column="Description" jdbcType="VARCHAR"/>
+            <result property="controlstring" column="ControlString" jdbcType="VARCHAR"/>
+            <result property="aview" column="aView" jdbcType="BIT"/>
+            <result property="anew" column="aNew" jdbcType="BIT"/>
+            <result property="acopy" column="aCopy" jdbcType="BIT"/>
+            <result property="adelete" column="aDelete" jdbcType="BIT"/>
+            <result property="ainactive" column="aInactive" jdbcType="BIT"/>
+            <result property="aactive" column="aActive" jdbcType="BIT"/>
+            <result property="aedit" column="aEdit" jdbcType="BIT"/>
+            <result property="aprint" column="aPrint" jdbcType="BIT"/>
+            <result property="aexport" column="aExport" jdbcType="BIT"/>
+            <result property="status" column="Status" jdbcType="VARCHAR"/>
+            <result property="isdeleted" column="IsDeleted" jdbcType="BIT"/>
+            <result property="lastby" column="LastBy" jdbcType="VARCHAR"/>
+            <result property="lastdate" column="LastDate" jdbcType="TIMESTAMP"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        ID,GroupCode,FunctionCode,
+        Description,ControlString,aView,
+        aNew,aCopy,aDelete,
+        aInactive,aActive,aEdit,
+        aPrint,aExport,Status,
+        IsDeleted,LastBy,LastDate
+    </sql>
+</mapper>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ppap.mapper.DepartmentMapper">
+
+    <resultMap id="BaseResultMap" type="com.ppap.domain.Department">
+            <id property="id" column="ID" jdbcType="INTEGER"/>
+            <result property="departmentcode" column="DepartmentCode" jdbcType="VARCHAR"/>
+            <result property="companycode" column="CompanyCode" jdbcType="VARCHAR"/>
+            <result property="branchcode" column="BranchCode" jdbcType="VARCHAR"/>
+            <result property="department" column="Department" jdbcType="VARCHAR"/>
+            <result property="isinactive" column="ISInactive" jdbcType="BIT"/>
+            <result property="langcode" column="LangCode" jdbcType="VARCHAR"/>
+            <result property="lastby" column="LastBy" jdbcType="VARCHAR"/>
+            <result property="lastdate" column="LastDate" jdbcType="TIMESTAMP"/>
+            <result property="isdeleted" column="ISdeleted" jdbcType="BIT"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        ID,DepartmentCode,CompanyCode,
+        BranchCode,Department,ISInactive,
+        LangCode,LastBy,LastDate,
+        ISdeleted
+    </sql>
+</mapper>
